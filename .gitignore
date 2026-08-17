@@ -37,7 +37,12 @@ package.json.bak
 .wxt
 
 # AI
-.claude
+# Ignore local .claude state, but track the shared SessionStart hook config.
+.claude/*
+!.claude/settings.json
+!.claude/hooks/
+.claude/hooks/*
+!.claude/hooks/session-start.sh
 .cursor
 .gemini
 .codex
