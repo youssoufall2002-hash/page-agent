@@ -4,6 +4,14 @@
         "tsBuildInfoFile": "./node_modules/.tmp/tsconfig.tsbuildinfo",
         "useDefineForClassFields": true,
         "strictNullChecks": true,
+        // WXT 0.21 turns these on by default in the generated .wxt/tsconfig.json.
+        // They are stricter than the rest of the monorepo and would flag many
+        // pre-existing patterns in imported library sources. Keep them off here to
+        // preserve the prior type-checking contract; adopting them is a separate,
+        // repo-wide change rather than part of the WXT upgrade.
+        "verbatimModuleSyntax": false,
+        "noUncheckedIndexedAccess": false,
+        "noImplicitOverride": false,
         "jsx": "react-jsx",
         "types": ["node", "chrome"],
         "paths": {

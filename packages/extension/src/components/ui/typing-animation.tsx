@@ -1,4 +1,4 @@
-import { MotionProps, motion, useInView } from 'motion/react'
+import { type MotionProps, motion, useInView } from 'motion/react'
 import { useEffect, useMemo, useRef, useState } from 'react'
 
 import { cn } from '@/lib/utils'
